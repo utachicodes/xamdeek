@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-23T16:45:02.396Z",
+  "online": null,
+  "stats": {
+    "buildings": 6667,
+    "roads": 627,
+    "drainage": 0,
+    "facilities": 91,
+    "terrainElevationM": {
+      "min": -5,
+      "max": 24
+    }
+  },
+  "checks": 6827,
+  "errors": [],
+  "warnings": []
+}

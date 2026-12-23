@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T16:45:02.397Z",
+  "pilot": {
+    "id": "pikine-centre",
+    "name": "Pikine centre (zone pilote)",
+    "commune": "Pikine",
+    "bbox": [
+      -17.398873167796612,
+      14.7565,
+      -17.382326832203386,
+      14.7725
+    ],
+    "center": [
+      -17.3906,
+      14.7645
+    ],
+    "displayCrs": "EPSG:4326",
+    "workingCrs": "EPSG:32628"
+  },
+  "sources": [
+    {
+      "id": "aws-terrarium-dem",
+      "name": "AWS Terrain Tiles (Terrarium)",
+      "provider": "AWS Open Data / Mapzen Terrain Tiles",
+      "sourceUrl": "https://registry.opendata.aws/terrain-tiles/",
+      "licence": "Mixed open data; attribution Mapzen/AWS Open Data (see docs)",
+      "retrievedAt": "2026-12-23",
+      "crs": "EPSG:4326 (horizontal)",
+      "verticalDatum": "orthométrique approximatif (SRTM/EGM96), non transformé",
+      "confidence": 0.6,
+      "description": "MNT mondial ~30 m, tuile Terrarium z14. Résolution native ~30 m, suréchantillonnée. Ce n’est pas le MNT ANAT 5 m."
+    },
+    {
+      "id": "osm-pikine",
+      "name": "OpenStreetMap – extrait zone pilote Pikine",
+      "provider": "© OpenStreetMap contributors",
+      "sourceUrl": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "retrievedAt": "2026-12-23",
+      "crs": "EPSG:4326",
+      "verticalDatum": "non applicable (2D)",
+      "confidence": 0.7,
+      "description": "Emprises bâties, voiries, voies ferrées, réseaux d’eau et équipements. Complétude OSM variable selon le quartier; les hauteurs OSM sont déclaratives, pas arpentées."
+    },
+    {
+      "id": "synthetic-flood-demo",
+      "name": "Échantillon synthétique d’inondation (démonstration)",
+      "provider": "xamdeek",
+      "licence": "Données synthétiques – aucun usage décisionnel",
+      "retrievedAt": "2026-12-23",
+      "crs": "EPSG:4326 (grille alignée sur le MNT)",
+      "verticalDatum": "non applicable",
+      "confidence": 0,
+      "description": "Champ de profondeur fictif pour tester l’interface de visualisation. Ce n’est pas une sortie LISFLOOD-FP ni une simulation hydrologique."
+    }
+  ],
+  "terrain": {
+    "sourceId": "aws-terrarium-dem",
+    "encoding": "int16le",
+    "heightScale": 0.1,
+    "heightOffset": 0,
+    "rows": "north-to-south",
+    "nativeResolutionM": 30,
+    "pixelResolutionM": 9.22,
+    "tiles": [
+      {
+        "id": "z14-x7400-y7512",
+        "bounds": [
+          -17.40234375,
+          14.753635331540439,
+          -17.38037109375,
+          14.774882506516256
+        ],
+        "width": 256,
+        "height": 256,
+        "url": "/data/terrain/z14-x7400-y7512.bin",
+        "minElevation": -5,
+        "maxElevation": 24,
+        "pilotStats": {
+          "minElevation": 0.1,
+          "maxElevation": 24,
+          "meanElevation": 12.2
+        }
+      }
+    ]
+  },
+  "layers": {
+    "buildings": {
+      "sourceId": "osm-pikine",
+      "count": 6667,
+      "tileScheme": "4x4 geographic grid, row 0 = south",
+      "rejected": {
+        "unclosedBuildingRings": 0,
+        "shortBuildingRings": 0,
+        "shortRoadLines": 0
+      },
+      "tiles": [
+        {
+          "id": "b-0-0",
+          "bounds": [
+            -17.398873167796612,
+            14.7565,
+            -17.394736583898307,
+            14.7605
+          ],
+          "count": 583,
+          "url": "/data/buildings/b-0-0.geojson"
+        },
+        {
+          "id": "b-0-1",
+          "bounds": [
+            -17.394736583898307,
+            14.7565,
+            -17.3906,
+            14.7605
+          ],
+          "count": 710,
+          "url": "/data/buildings/b-0-1.geojson"
+        },
+        {
+          "id": "b-0-2",
+          "bounds": [
+            -17.3906,
+            14.7565,
+            -17.38646341610169,
+            14.7605
+          ],
+          "count": 389,
+          "url": "/data/buildings/b-0-2.geojson"
+        },
+        {
+          "id": "b-0-3",
+          "bounds": [
+            -17.38646341610169,
+            14.7565,
+            -17.382326832203386,
+            14.7605
+          ],
+          "count": 124,
+          "url": "/data/buildings/b-0-3.geojson"
+        },
+        {
+          "id": "b-1-0",
+          "bounds": [
+            -17.398873167796612,
+            14.7605,
+            -17.394736583898307,
+            14.764500000000002
+          ],
+          "count": 390,
+          "url": "/data/buildings/b-1-0.geojson"
+        },
+        {
+          "id": "b-1-1",
+          "bounds": [
+            -17.394736583898307,
+            14.7605,
+            -17.3906,
+            14.764500000000002
+          ],
+          "count": 668,
+          "url": "/data/buildings/b-1-1.geojson"
+        },
+        {
+          "id": "b-1-2",
+          "bounds": [
+            -17.3906,
+            14.7605,
+            -17.38646341610169,
+            14.764500000000002
+          ],
+          "count": 558,
+          "url": "/data/buildings/b-1-2.geojson"
+        },
+        {
+          "id": "b-1-3",
+          "bounds": [
+            -17.38646341610169,
+            14.7605,
+            -17.382326832203386,
+            14.764500000000002
+          ],
+          "count": 655,
+          "url": "/data/buildings/b-1-3.geojson"
+        },
+        {
+          "id": "b-2-0",
+          "bounds": [
+            -17.398873167796612,
+            14.764500000000002,
+            -17.394736583898307,
+            14.768500000000001
+          ],
+          "count": 79,
+          "url": "/data/buildings/b-2-0.geojson"
+        },
+        {
+          "id": "b-2-1",
+          "bounds": [
+            -17.394736583898307,
+            14.764500000000002,
+            -17.3906,
+            14.768500000000001
+          ],
+          "count": 371,
+          "url": "/data/buildings/b-2-1.geojson"
+        },
+        {
+          "id": "b-2-2",
+          "bounds": [
+            -17.3906,
+            14.764500000000002,
+            -17.38646341610169,
+            14.768500000000001
+          ],
+          "count": 681,
+          "url": "/data/buildings/b-2-2.geojson"
+        },
+        {
+          "id": "b-2-3",
+          "bounds": [
+            -17.38646341610169,
+            14.764500000000002,
+            -17.382326832203386,
+            14.768500000000001
+          ],
+          "count": 696,
+          "url": "/data/buildings/b-2-3.geojson"
+        },
+        {
+          "id": "b-3-0",
+          "bounds": [
+            -17.398873167796612,
+            14.768500000000001,
+            -17.394736583898307,
+            14.7725
+          ],
+          "count": 15,
+          "url": "/data/buildings/b-3-0.geojson"
+        },
+        {
+          "id": "b-3-1",
+          "bounds": [
+            -17.394736583898307,
+            14.768500000000001,
+            -17.3906,
+            14.7725
+          ],
+          "count": 122,
+          "url": "/data/buildings/b-3-1.geojson"
+        },
+        {
+          "id": "b-3-2",
+          "bounds": [
+            -17.3906,
+            14.768500000000001,
+            -17.38646341610169,
+            14.7725
+          ],
+          "count": 137,
+          "url": "/data/buildings/b-3-2.geojson"
+        },
+        {
+          "id": "b-3-3",
+          "bounds": [
+            -17.38646341610169,
+            14.768500000000001,
+            -17.382326832203386,
+            14.7725
+          ],
+          "count": 489,
+          "url": "/data/buildings/b-3-3.geojson"
+        }
+      ]
+    },
+    "roads": {
+      "sourceId": "osm-pikine",
+      "count": 627,
+      "bridges": 0,
+      "railways": 4,
+      "url": "/data/infrastructure/roads.geojson"
+    },
+    "drainage": {
+      "sourceId": "osm-pikine",
+      "count": 0,
+      "covered": 0,
+      "url": "/data/infrastructure/drainage.geojson"
+    },
+    "facilities": {
+      "sourceId": "osm-pikine",
+      "count": 91,
+      "url": "/data/infrastructure/facilities.geojson"
+    },
+    "floodSample": {
+      "sourceId": "synthetic-flood-demo",
+      "synthetic": true,
+      "label": "Démonstration synthétique – pas une simulation hydrologique",
+      "depthEncoding": "int16le",
+      "depthScale": 0.01,
+      "url": "/data/flood/sample-depth.bin",
+      "bounds": [
+        -17.40234375,
+        14.753635331540439,
+        -17.38037109375,
+        14.774882506516256
+      ],
+      "width": 256,
+      "height": 256,
+      "maxDepthM": 0.69
+    }
+  },
+  "basemap": {
+    "sourceId": "aws-terrarium-dem",
+    "url": "/data/basemap/terrain-hillshade.png",
+    "bounds": [
+      -17.40234375,
+      14.753635331540439,
+      -17.38037109375,
+      14.774882506516256
+    ],
+    "width": 256,
+    "height": 256,
+    "attribution": "© OpenStreetMap contributors · MNT AWS Terrarium / Mapzen"
+  },
+  "quality": {
+    "generatedAt": "2026-12-23T16:45:02.396Z",
+    "checks": 6827,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "buildings": 6667,
+      "roads": 627,
+      "drainage": 0,
+      "facilities": 91,
+      "terrainElevationM": {
+        "min": -5,
+        "max": 24
+      }
+    },
+    "online": null
+  }
+}

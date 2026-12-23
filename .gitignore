@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# tests
+coverage/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/var/
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+
+# raw geodata stays out of git (large, licensed, re-downloadable)
+data/raw/
+
+# generated from node_modules by scripts/sync-maplibre-worker.mjs
+public/maplibre/
+
+# macOS
+.DS_Store
+
+# third-party solver sources and build outputs
+backend/vendor/

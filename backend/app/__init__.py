@@ -1,0 +1,1 @@
+"""xamdeek geospatial API (FastAPI)."""
